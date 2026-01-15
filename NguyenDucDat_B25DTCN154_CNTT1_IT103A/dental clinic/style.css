@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box  ;
+}
+
+.header{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0EA5E9 ;
+    height: 150px auto;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 12px;
+}
+
+
+.header p{
+    font-size: 12px;
+    display: inline;
+}
+
+.menu{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E0F2FE;
+    padding: 5px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.menu a{
+    margin: 0 12px;
+    text-decoration: none;
+    color: #2769A1;
+    font-weight: 600;
+}
+
+.menu a:hover{
+    color: white;
+    background-color: #0284c7;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.section .introduce{
+    background-color:#fff ;
+}
